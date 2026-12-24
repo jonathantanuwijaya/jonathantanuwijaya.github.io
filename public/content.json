@@ -184,6 +184,14 @@
             "Firebase Crashlytics"
           ],
           "details": "Developed and maintained a Flutter HRIS app serving about 20,000 users. Added Firebase Crashlytics and a transaction-revision feature that lets users edit transactions."
+        },
+        {
+          "label": "GENERATIVE AI PROJECT",
+          "title": "DoodleMood",
+          "visual": "desktop",
+          "description": "A generative AI project designed to help students cope with anxiety through doodling and reflection as an initial step before seeking professional guidance.",
+          "tags": ["Generative AI", "JavaScript", "Canvas"],
+          "details": "DoodleMood aims to give students a gentle space to express feelings before seeking professional support. The current frontend supports drawing, color selection, and PNG export; AI image generation is not connected yet. It is not therapy or a substitute for professional care."
         }
       ],
       "detailsLabel": "View project details",
@@ -406,6 +414,14 @@
             "Firebase Crashlytics"
           ],
           "details": "開發並維護約有 2 萬名使用者的 Flutter 人資應用程式。加入 Firebase Crashlytics，並新增交易修訂功能，讓使用者可以修改交易資料。"
+        },
+        {
+          "label": "生成式 AI 專案",
+          "title": "DoodleMood",
+          "visual": "desktop",
+          "description": "旨在透過塗鴉與反思，幫助學生初步應對焦慮，並鼓勵他們在需要時尋求專業協助的生成式 AI 專案。",
+          "tags": ["生成式 AI", "JavaScript", "Canvas"],
+          "details": "DoodleMood 旨在提供一個溫和的空間，讓學生表達感受，並在需要時尋求專業協助。目前前端支援繪圖、選色與匯出 PNG；AI 圖像生成功能尚未串接。它不是心理治療，也不能取代專業照護。"
         }
       ],
       "detailsLabel": "查看專案詳情",
